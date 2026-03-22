@@ -2,7 +2,7 @@
 
 A minimalist, high-fidelity single-page product showcase for **MoonshotCraft**, focusing on an elegant, friction-free digital experience. This project uses a sophisticated **Dark Mode Glassmorphism** aesthetic to represent a professional "moonshot" space theme.
 
-![MoonshotCraft Banner](og-image.png)
+![MoonshotCraft Banner](og-image.svg)
 
 ## ✨ Design Philosophy
 The design is built on the principle of "Less is More," utilizing subtle micro-animations and deep-space mesh gradients to create a premium feel without clutter.
@@ -25,9 +25,9 @@ The design is built on the principle of "Less is More," utilizing subtle micro-a
 ```text
 moonshotcraft-github/
 ├── index.html            <- Main application & design system
-├── favicon.png           <- 32x32 browser tab icon
-├── apple-touch-icon.png  <- 192x192 brand logo/app icon
-├── og-image.png          <- 1200x630 Open Graph sharing banner
+├── favicon.svg           <- Browser tab icon
+├── apple-touch-icon.svg  <- Brand logo/app icon
+├── og-image.svg          <- Social sharing banner (SVG)
 └── README.md             <- You are here
 ```
 
